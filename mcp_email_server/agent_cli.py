@@ -27,7 +27,7 @@ import sys
 import tempfile
 import time
 from collections.abc import Sequence
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 
 PROG = "mail-agent-cli"
@@ -323,7 +323,8 @@ def tool_arguments(namespace: argparse.Namespace, input_schema: dict[str, Any]) 
 
 
 def _safe_filename(raw: object) -> str:
-    name = Path(str(raw or "")).name if raw else ""
+    # Fork: mail clients send Windows-style names too, so split on both separators on every OS.
+    name = PureWindowsPath(str(raw or "")).name if raw else ""
     name = _UNSAFE_FILENAME.sub("_", name).strip(" .")
     return name[:120] or "attachment"
 

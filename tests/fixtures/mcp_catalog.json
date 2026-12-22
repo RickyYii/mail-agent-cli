@@ -1856,11 +1856,7 @@
                         "title": "Attachments"
                     }
                 },
-                "required": [
-                    "account_name",
-                    "email_id",
-                    "body"
-                ],
+                "required": ["account_name", "email_id", "body"],
                 "title": "save_reply_draftArguments",
                 "type": "object"
             },
@@ -1871,9 +1867,7 @@
                         "type": "string"
                     }
                 },
-                "required": [
-                    "result"
-                ],
+                "required": ["result"],
                 "title": "save_reply_draftOutput",
                 "type": "object"
             },
@@ -1946,11 +1940,7 @@
                         "title": "Attachments"
                     }
                 },
-                "required": [
-                    "account_name",
-                    "email_id",
-                    "body"
-                ],
+                "required": ["account_name", "email_id", "body"],
                 "title": "send_replyArguments",
                 "type": "object"
             },
@@ -1961,9 +1951,7 @@
                         "type": "string"
                     }
                 },
-                "required": [
-                    "result"
-                ],
+                "required": ["result"],
                 "title": "send_replyOutput",
                 "type": "object"
             },

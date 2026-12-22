@@ -17,7 +17,7 @@ IMAP and SMTP.
 > settings whenever it is convenient.
 
 `mcp-email-server` supports Windows, macOS, and Linux. See
-[Security](docs/security.md) for platform-specific filesystem and credential
+[Security](security.md) for platform-specific filesystem and credential
 storage details.
 
 ## Optional migration for existing installations
@@ -38,8 +38,8 @@ complete import selects managed mode; otherwise the existing legacy settings
 remain selected. The source TOML file and its legacy keyring entries are left
 untouched. You can also run `uvx mcp-email-server@latest ui` and choose **Import
 existing settings**. After a successful import, restart running MCP clients. See
-the detailed [upgrade guidance](docs/getting-started.md#upgrading-to-local-email-app-v2)
-and [import troubleshooting](docs/troubleshooting.md#legacy-import-reports-a-conflict-or-missing-credential).
+the detailed [upgrade guidance](getting-started.md#upgrading-to-local-email-app-v2)
+and [import troubleshooting](troubleshooting.md#legacy-import-reports-a-conflict-or-missing-credential).
 
 ## Quick start
 

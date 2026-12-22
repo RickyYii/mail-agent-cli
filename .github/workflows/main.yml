@@ -103,6 +103,9 @@ jobs:
 
   browser-e2e:
     name: Real-browser management UI E2E
+    # Fork: frontend/e2e still drives the upstream English UI; this fork's setup page is
+    # Chinese and starts on the simple panel. Re-enable once the scripts are rewritten.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
